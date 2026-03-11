@@ -1,0 +1,9 @@
+[project]
+name = "claudesearch"
+version = "0.1.0"
+description = "Search and browse Claude Code conversation history"
+requires-python = ">=3.11"
+dependencies = ["rich"]
+
+[project.scripts]
+claudesearch = "claudesearch:main"
